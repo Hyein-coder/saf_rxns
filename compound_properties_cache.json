@@ -1,0 +1,2197 @@
+{
+  "(1-Methyl-1-propenyl)benzene": {
+    "smiles": "CC=C(C)C1=CC=CC=C1",
+    "formula": "C10H12",
+    "mw": "132.20"
+  },
+  "(1-Methylbutyl)cyclohexane": {
+    "smiles": "CCCC(C)C1CCCCC1",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "(1-Methylethyl)cyclohexane": {
+    "smiles": "CC(C)C1CCCCC1",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "(1-Methylethyl)cyclopentane": {
+    "smiles": "CC(C)C1CCCC1",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "(1R,2R,8S,8Ar)-8-Hydroxy-1-(2-hydroxyethyl)-1,2,5,5-tetramethyl-cis-decalin": {
+    "smiles": "CC1CCC2C(C1(C)CCO)C(CCC2(C)C)O",
+    "formula": "C16H30O2",
+    "mw": "254.41"
+  },
+  "(1S-cis)-1,6-Dimethyl-4-(1-methylethyl)-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "C[C@H]1CC[C@H](C2=C1C=CC(=C2)C)C(C)C",
+    "formula": "C15H22",
+    "mw": "202.33"
+  },
+  "(2-Methylbutyl)cyclohexane": {
+    "smiles": "CCC(C)CC1CCCCC1",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "(2-Methylbutyl)cyclopentane": {
+    "smiles": "CCC(C)CC1CCCC1",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "(2-Methylpropyl)cyclohexane": {
+    "smiles": "CC(C)CC1CCCCC1",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "(3-Methylpentyl)cyclohexane": {
+    "smiles": "CCC(C)CCC1CCCCC1",
+    "formula": "C12H24",
+    "mw": "168.32"
+  },
+  "(4-Methylpentyl)cyclohexane": {
+    "smiles": "CC(C)CCCC1CCCCC1",
+    "formula": "C12H24",
+    "mw": "168.32"
+  },
+  "1,1'-(1,5-Pentanediyl)biscyclohexane": {
+    "smiles": "C1CCC(CC1)CCCCCC2CCCCC2",
+    "formula": "C17H32",
+    "mw": "236.4"
+  },
+  "1,1'-Bicyclohexyl": {
+    "smiles": "C1CCC(CC1)C2CCCCC2",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "1,1,2-Trimethylcyclohexane": {
+    "smiles": "CC1CCCCC1(C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1,1,3-Trimethyl-2,3-dihydro-1H-indene": {
+    "smiles": "CC1CC(C2=CC=CC=C12)(C)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,1,3-Trimethylcyclohexane": {
+    "smiles": "CC1CCCC(C1)(C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1,1,4,6-Tetramethyl-2,3-dihydro-1H-indene": {
+    "smiles": "CC1=CC(=C2CCC(C2=C1)(C)C)C",
+    "formula": "C13H18",
+    "mw": "174.28"
+  },
+  "1,1,6-Trimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1=CC2=C(C=C1)C(CCC2)(C)C",
+    "formula": "C13H18",
+    "mw": "174.28"
+  },
+  "1,1-Dimethylnaphthalen-2(1H)-one": {
+    "smiles": "CC1(C(=O)C=CC2=CC=CC=C21)C",
+    "formula": "C12H12O",
+    "mw": "172.22"
+  },
+  "1,13-Tetradecadiene": {
+    "smiles": "C=CCCCCCCCCCCC=C",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "1,2,3,4,5,6,7,8-Octahydroanthracene": {
+    "smiles": "C1CCC2=CC3=C(CCCC3)C=C2C1",
+    "formula": "C14H18",
+    "mw": "186.29"
+  },
+  "1,2,3,4-Tetrahydro-1,8-dimethylnaphthalene": {
+    "smiles": "CC1CCCC2=CC=CC(=C12)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-2-methylnaphthalene": {
+    "smiles": "CC1CCC2=CC=CC=C2C1",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "1,2,3,4-Tetrahydro-5,7-dimethylnaphthalene": {
+    "smiles": "CC1=CC(=C2CCCCC2=C1)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-5-methylnaphthalene": {
+    "smiles": "CC1=C2CCCCC2=CC=C1",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "1,2,3,4-Tetrahydro-6,7-dimethylnaphthalene": {
+    "smiles": "CC1=CC2=C(CCCC2)C=C1C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-6-methylnaphthalene": {
+    "smiles": "CC1=CC2=C(CCCC2)C=C1",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "1,2,3,4-Tetrahydronaphthalene": {
+    "smiles": "C1CCC2=CC=CC=C2C1",
+    "formula": "C10H12",
+    "mw": "132.20"
+  },
+  "1,2,3,5-Tetramethylcyclohexane": {
+    "smiles": "CC1CC(C(C(C1)C)C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1,2,3,6,7,8-Hexahydropyrene": {
+    "smiles": "C1CC2=C3C(=CC=C4C3=C(CCC4)C=C2)C1",
+    "formula": "C16H16",
+    "mw": "208.30"
+  },
+  "1,2,3-Trimethylbenzene": {
+    "smiles": "CC1=C(C(=CC=C1)C)C",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "1,2,3-Trimethylcyclohexane": {
+    "smiles": "CC1CCCC(C1C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1,2,3-Trimethylcyclopentane": {
+    "smiles": "CC1CCC(C1C)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1,2,4,5-Tetraethylcyclohexane": {
+    "smiles": "CCC1CC(C(CC1CC)CC)CC",
+    "formula": "C14H28",
+    "mw": "196.37"
+  },
+  "1,2,4,5-Tetramethylbenzene": {
+    "smiles": "CC1=CC(=C(C=C1C)C)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "1,2,4-Trimethylbenzene": {
+    "smiles": "CC1=CC(=C(C=C1)C)C",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "1,2,4-Trimethylcyclohexane": {
+    "smiles": "CC1CCC(C(C1)C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1,2,4-Trimethylcyclopentane": {
+    "smiles": "CC1CC(C(C1)C)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1,2-Dimethyl-2,3-dihydro-1H-indene": {
+    "smiles": "CC1CC2=CC=CC=C2C1C",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "1,2-Dimethyl-3-pentyl-4-propylcyclohexane": {
+    "smiles": "CCCCCC1C(C(CCC1CCC)C)C",
+    "formula": "C16H32",
+    "mw": "224.42"
+  },
+  "1,2-Dimethylbenzene": {
+    "smiles": "CC1=CC=CC=C1C",
+    "formula": "C8H10",
+    "mw": "106.16"
+  },
+  "1,2-Dimethylbenzene (o-Xylene)": {
+    "smiles": "CC1=CC=CC=C1C",
+    "formula": "C8H10",
+    "mw": "106.16"
+  },
+  "1,2-Dimethylcyclohexane": {
+    "smiles": "CC1CCCCC1C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1,2-Dimethylcyclohexene": {
+    "smiles": "CC1=C(CCCC1)C",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "1,2-Dimethylcyclooctene": {
+    "smiles": "CC1=C(CCCCCC1)C",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "1,2-Dimethylcyclopentane": {
+    "smiles": "CC1CCCC1C",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "1,2-Dimethyldecahydronaphthalene": {
+    "smiles": "CC1CCC2CCCCC2C1C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "1,3,5-Trimethyl-cyclohexane": {
+    "smiles": "CC1CC(CC(C1)C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1,3-Dimethylbenzene": {
+    "smiles": "CC1=CC(=CC=C1)C",
+    "formula": "C8H10",
+    "mw": "106.16"
+  },
+  "1,3-Dimethylbenzene (m-Xylene)": {
+    "smiles": "CC1=CC(=CC=C1)C",
+    "formula": "C8H10",
+    "mw": "106.16"
+  },
+  "1,3-Dimethylcyclohexane": {
+    "smiles": "CC1CCCC(C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1,3-Dimethylcyclopentane": {
+    "smiles": "CC1CCC(C1)C",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "1,3-Dimethylnaphthalene": {
+    "smiles": "CC1=CC2=CC=CC=C2C(=C1)C",
+    "formula": "C12H12",
+    "mw": "156.22"
+  },
+  "1,4-Diethylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)CC",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1,4-Dimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1CCC(C2=CC=CC=C12)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,4-Dimethylcyclohexane": {
+    "smiles": "CC1CCC(CC1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1,4:3,6-Dianhydro-alpha-D-glucopyranose": {
+    "smiles": "C1C2C3C(O1)C(C(O2)O3)O",
+    "formula": "C6H8O4",
+    "mw": "144.12"
+  },
+  "1,6,8-Trimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1CCCC2=CC(=CC(=C12)C)C",
+    "formula": "C13H18",
+    "mw": "174.28"
+  },
+  "1,6-Dimethylcyclohexene": {
+    "smiles": "CC1CCCC=C1C",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "1,6-Dimethyldecahydronaphthalene": {
+    "smiles": "CC1CCC2C(CCCC2C1)C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "1,9-Tetradecadiene": {
+    "smiles": "CCCC/C=C\\CCCCCCC=C",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "1-(4-Hydroxy-3-methoxyphenyl)ethanone": {
+    "smiles": "CC(=O)C1=CC(=C(C=C1)O)OC",
+    "formula": "C9H10O3",
+    "mw": "166.17"
+  },
+  "1-(4-Hydroxy-3-methoxyphenyl)propan-2-one": {
+    "smiles": "CC(=O)CC1=CC(=C(C=C1)O)OC",
+    "formula": "C10H12O3",
+    "mw": "180.20"
+  },
+  "1-(Acetyloxy)-2-propanone": {
+    "smiles": "CC(=O)COC(=O)C",
+    "formula": "C5H8O3",
+    "mw": "116.11"
+  },
+  "1-(Ethenyloxy)hexadecane": {
+    "smiles": "CCCCCCCCCCCCCCCCOC=C",
+    "formula": "C18H36O",
+    "mw": "268.5"
+  },
+  "1-Allyl-3-methylindole-2-carbaldehyde": {
+    "smiles": "CC1=C(N(C2=CC=CC=C12)CC=C)C=O",
+    "formula": "C13H13NO",
+    "mw": "199.25"
+  },
+  "1-Butanol": {
+    "smiles": "CCCCO",
+    "formula": "C4H10O",
+    "mw": "74.12"
+  },
+  "1-Butyl-1-methyl-2-propylcyclopropane": {
+    "smiles": "CCCCC1(CC1CCC)C",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "1-Butylcyclohexene": {
+    "smiles": "CCCCC1=CCCCC1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "1-Cyclohexyl-3-methylbenzene": {
+    "smiles": "CC1=CC(=CC=C1)C2CCCCC2",
+    "formula": "C13H18",
+    "mw": "174.28"
+  },
+  "1-Cyclohexylheptene": {
+    "smiles": "CCCCC/C=C/C1CCCCC1",
+    "formula": "C13H24",
+    "mw": "180.33"
+  },
+  "1-Decene": {
+    "smiles": "CCCCCCCCC=C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1-Ethenyl-4-ethylbenzene": {
+    "smiles": "CCC1=CC=C(C=C1)C=C",
+    "formula": "C10H12",
+    "mw": "132.20"
+  },
+  "1-Ethyl-1-methylcyclohexane": {
+    "smiles": "CCC1(CCCCC1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Ethyl-2,3-dimethylcyclohexane": {
+    "smiles": "CCC1CCCC(C1C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1-Ethyl-2-methylbenzene": {
+    "smiles": "CCC1=CC=CC=C1C",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "1-Ethyl-2-methylcyclohexane": {
+    "smiles": "CCC1CCCCC1C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Ethyl-2-methylcyclopentane": {
+    "smiles": "CCC1CCCC1C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1-Ethyl-2-propylcyclohexane": {
+    "smiles": "CCCC1CCCCC1CC",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "1-Ethyl-3-Methylbenzene": {
+    "smiles": "CCC1=CC=CC(=C1)C",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "1-Ethyl-3-methylcyclohexane": {
+    "smiles": "CCC1CCCC(C1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Ethyl-3-methylcyclopentane": {
+    "smiles": "CCC1CCC(C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "1-Ethyl-4-methylbenzene": {
+    "smiles": "CCC1=CC=C(C=C1)C",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "1-Ethyl-4-methylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Hexanol": {
+    "smiles": "CCCCCCO",
+    "formula": "C6H14O",
+    "mw": "102.17"
+  },
+  "1-Hexylcyclohexene": {
+    "smiles": "CCCCCCC1=CCCCC1",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "1-Hydroxy-2-propanone": {
+    "smiles": "CC(=O)CO",
+    "formula": "C3H6O2",
+    "mw": "74.08"
+  },
+  "1-Methoxycyclohexane": {
+    "smiles": "COC1CCCCC1",
+    "formula": "C7H14O",
+    "mw": "114.19"
+  },
+  "1-Methyl-2-methylenecyclohexane": {
+    "smiles": "CC1CCCCC1=C",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "1-Methyl-2-pentylcyclohexane": {
+    "smiles": "CCCCCC1CCCCC1C",
+    "formula": "C12H24",
+    "mw": "168.32"
+  },
+  "1-Methyl-2-propylbenzene": {
+    "smiles": "CCCC1=CC=CC=C1C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "1-Methyl-2-propylcyclohexane": {
+    "smiles": "CCCC1CCCCC1C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1-Methyl-2-propylcyclopentane": {
+    "smiles": "CCCC1CCCC1C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Methyl-3-(1-methylethyl)benzene": {
+    "smiles": "CC1=CC(=CC=C1)C(C)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "1-Methyl-3-(1-methylethyl)cyclopentane": {
+    "smiles": "CC1CCC(C1)C(C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Methyl-3-propylbenzene": {
+    "smiles": "CCCC1=CC=CC(=C1)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "1-Methyl-3-propylcyclohexane": {
+    "smiles": "CCCC1CCCC(C1)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1-Methyl-4-(1-methylethyl)cyclohexane": {
+    "smiles": "CC1CCC(CC1)C(C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "1-Methyl-4-(1-methylethylidene)cyclohexane": {
+    "smiles": "CC1CCC(=C(C)C)CC1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "1-Methyl-4-(1-methylpropyl)benzene": {
+    "smiles": "CCC(C)C1=CC=C(C=C1)C",
+    "formula": "C11H16",
+    "mw": "148.24"
+  },
+  "1-Methyl-4-propylbenzene": {
+    "smiles": "CCCC1=CC=C(C=C1)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "1-Methylcyclodecene": {
+    "smiles": "C/C/1=C/CCCCCCCC1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "1-Methylcycloundecene": {
+    "smiles": "CC1=CCCCCCCCCC1",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "1-Methyldecahydronaphthalene": {
+    "smiles": "CC1CCCC2C1CCCC2",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "1-Methylindan": {
+    "smiles": "CC1CCC2=CC=CC=C12",
+    "formula": "C10H12",
+    "mw": "132.20"
+  },
+  "1-Oxaspiro[4.5]decan-7-one": {
+    "smiles": "C1CC(=O)CC2(C1)CCCO2",
+    "formula": "C9H14O2",
+    "mw": "154.21"
+  },
+  "1-Pentadecyne": {
+    "smiles": "CCCCCCCCCCCCCC#C",
+    "formula": "C15H28",
+    "mw": "208.38"
+  },
+  "1-Pentylcyclohexene": {
+    "smiles": "CCCCCC1=CCCCC1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "1-Propanol": {
+    "smiles": "CCCO",
+    "formula": "C3H8O",
+    "mw": "60.10"
+  },
+  "11-Hexadecynal": {
+    "smiles": "CCCCC#CCCCCCCCCCC=O",
+    "formula": "C16H28O",
+    "mw": "236.39"
+  },
+  "17-Pentatriacontene": {
+    "smiles": "CCCCCCCCCCCCCCCCC/C=C/CCCCCCCCCCCCCCCC",
+    "formula": "C35H70",
+    "mw": "490.9"
+  },
+  "18-Norabietane": {
+    "smiles": "C[C@H]1CCC[C@]2([C@H]1CC[C@@H]3[C@@H]2CC[C@@H](C3)C(C)C)C",
+    "formula": "C19H34",
+    "mw": "262.5"
+  },
+  "2,3,4,5-Tetramethyl-2-cyclopenten-1-one": {
+    "smiles": "CC1C(C(=O)C(=C1C)C)C",
+    "formula": "C9H14O",
+    "mw": "138.21"
+  },
+  "2,3-Anhydro-D-mannosan": {
+    "smiles": "C1[C@@H]2[C@H]([C@H]3[C@H](O3)C(O1)O2)O",
+    "formula": "C6H8O4",
+    "mw": "144.12"
+  },
+  "2,3-Dihydro-1,1,3-trimethyl-1H-indene": {
+    "smiles": "CC1CC(C2=CC=CC=C12)(C)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "2,3-Dihydro-1,1,6-trimethyl-1H-indene": {
+    "smiles": "CC1=CC2=C(CCC2(C)C)C=C1",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "2,3-Dihydro-1,4,7-trimethyl-1H-indene": {
+    "smiles": "CC1CCC2=C(C=CC(=C12)C)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "2,3-Dihydro-1H-indene": {
+    "smiles": "C1CC2=CC=CC=C2C1",
+    "formula": "C9H10",
+    "mw": "118.18"
+  },
+  "2,3-Dimethyl-1H-indene": {
+    "smiles": "CC1=C(C2=CC=CC=C2C1)C",
+    "formula": "C11H12",
+    "mw": "144.21"
+  },
+  "2,3-Dimethyldecahydronaphthalene": {
+    "smiles": "CC1CC2CCCCC2CC1C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "2,4-Dimethyl-hexane": {
+    "smiles": "CCC(C)CC(C)C",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "2,4-Dimethylheptane": {
+    "smiles": "CCCC(C)CC(C)C",
+    "formula": "C9H20",
+    "mw": "128.25"
+  },
+  "2,4-Dimethylphenol": {
+    "smiles": "CC1=CC(=C(C=C1)O)C",
+    "formula": "C8H10O",
+    "mw": "122.16"
+  },
+  "2,5,8-Trimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1CCC2=C(C=CC(=C2C1)C)C",
+    "formula": "C13H18",
+    "mw": "174.28"
+  },
+  "2,5-Dimethoxytetrahydrofuran": {
+    "smiles": "COC1CCC(O1)OC",
+    "formula": "C6H12O3",
+    "mw": "132.16"
+  },
+  "2,5-Dimethyltetrahydrofuran": {
+    "smiles": "CC1CCC(O1)C",
+    "formula": "C6H12O",
+    "mw": "100.16"
+  },
+  "2,6,6-Trimethylbicyclo[3.1.1]heptane": {
+    "smiles": "CC1CCC2CC1C2(C)C",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "2,6-Dimethyl-4-phenylazulene": {
+    "smiles": "CC1=CC(=C2C=C(C=C2C=C1)C)C3=CC=CC=C3",
+    "formula": "C18H16",
+    "mw": "232.3"
+  },
+  "2,6-Dimethyldecahydronaphthalene": {
+    "smiles": "CC1CCC2CC(CCC2C1)C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "2,7-Dimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1CCC2=C(C1)C=C(C=C2)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "2-(4-Hydroxy-3-methoxyphenyl)acetamide": {
+    "smiles": "COC1=C(C=CC(=C1)CC(=O)N)O",
+    "formula": "C9H11NO3",
+    "mw": "181.19"
+  },
+  "2-Butyl-1,1'-bicyclohexyl": {
+    "smiles": "CCCCC1CCCCC1C2CCCCC2",
+    "formula": "C16H30",
+    "mw": "222.41"
+  },
+  "2-Butyldecahydronaphthalene": {
+    "smiles": "CCCCC1CCC2CCCCC2C1",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "2-Ethyl-1,4-dimethylbenzene": {
+    "smiles": "CCC1=C(C=CC(=C1)C)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "2-Ethylcyclopentanone": {
+    "smiles": "CCC1CCCC1=O",
+    "formula": "C7H12O",
+    "mw": "112.17"
+  },
+  "2-Ethyldecahydronaphthalene": {
+    "smiles": "CCC1CCC2CCCCC2C1",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "2-Ethyldecalin": {
+    "smiles": "CCC1CCC2CCCCC2C1",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "2-Hydroxy-3-methylcyclopent-2-en-1-one": {
+    "smiles": "CC1=C(C(=O)CC1)O",
+    "formula": "C6H8O2",
+    "mw": "112.13"
+  },
+  "2-Hydroxycyclopent-2-en-1-one": {
+    "smiles": "C1CC(=O)C(=C1)O",
+    "formula": "C5H6O2",
+    "mw": "98.10"
+  },
+  "2-Hydroxyfluoranthene": {
+    "smiles": "C1=CC=C2C(=C1)C3=CC=CC4=CC(=CC2=C43)O",
+    "formula": "C16H10O",
+    "mw": "218.25"
+  },
+  "2-Methoxy-4-(1-propenyl)phenol": {
+    "smiles": "C/C=C/C1=CC(=C(C=C1)O)OC",
+    "formula": "C10H12O2",
+    "mw": "164.20"
+  },
+  "2-Methoxy-4-methylphenol": {
+    "smiles": "CC1=CC(=C(C=C1)O)OC",
+    "formula": "C8H10O2",
+    "mw": "138.16"
+  },
+  "2-Methoxy-4-vinylphenol": {
+    "smiles": "COC1=C(C=CC(=C1)C=C)O",
+    "formula": "C9H10O2",
+    "mw": "150.17"
+  },
+  "2-Methoxy-6-methylphenol": {
+    "smiles": "CC1=C(C(=CC=C1)OC)O",
+    "formula": "C8H10O2",
+    "mw": "138.16"
+  },
+  "2-Methoxybenzeneethanol": {
+    "smiles": "COC1=CC=CC=C1CCO",
+    "formula": "C9H12O2",
+    "mw": "152.19"
+  },
+  "2-Methoxyphenol": {
+    "smiles": "COC1=CC=CC=C1O",
+    "formula": "C7H8O2",
+    "mw": "124.14"
+  },
+  "2-Methoxytetrahydrofuran": {
+    "smiles": "COC1CCCO1",
+    "formula": "C5H10O2",
+    "mw": "102.13"
+  },
+  "2-Methyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1CCC2=CC=CC=C2C1",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "2-Methyl-1,4-benzenediol": {
+    "smiles": "CC1=C(C=CC(=C1)O)O",
+    "formula": "C7H8O2",
+    "mw": "124.14"
+  },
+  "2-Methyl-4,5-nonadiene": {
+    "smiles": "CCCC=C=CCC(C)C",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "2-Methyl-trans-decalin": {
+    "smiles": "CC1CC[C@@H]2CCCC[C@H]2C1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "2-Methylazetidine": {
+    "smiles": "CC1CCN1",
+    "formula": "C4H9N",
+    "mw": "71.12"
+  },
+  "2-Methylbutane": {
+    "smiles": "CCC(C)C",
+    "formula": "C5H12",
+    "mw": "72.15"
+  },
+  "2-Methylcyclopent-2-en-1-one": {
+    "smiles": "CC1=CCCC1=O",
+    "formula": "C6H8O",
+    "mw": "96.13"
+  },
+  "2-Methylcyclopentanone": {
+    "smiles": "CC1CCCC1=O",
+    "formula": "C6H10O",
+    "mw": "98.14"
+  },
+  "2-Methyldecahydronaphthalene": {
+    "smiles": "CC1CCC2CCCCC2C1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "2-Methyldecalin": {
+    "smiles": "CC1CCC2CCCCC2C1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "2-Methylheptane": {
+    "smiles": "CCCCCC(C)C",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "2-Methylnonane": {
+    "smiles": "CCCCCCCC(C)C",
+    "formula": "C10H22",
+    "mw": "142.28"
+  },
+  "2-Methylpentane": {
+    "smiles": "CCCC(C)C",
+    "formula": "C6H14",
+    "mw": "86.18"
+  },
+  "2-Methylphenol": {
+    "smiles": "CC1=CC=CC=C1O",
+    "formula": "C7H8O",
+    "mw": "108.14"
+  },
+  "2-Methylpropane": {
+    "smiles": "CC(C)C",
+    "formula": "C4H10",
+    "mw": "58.12"
+  },
+  "2-Methyltetrahydrofuran": {
+    "smiles": "CC1CCCO1",
+    "formula": "C5H10O",
+    "mw": "86.13"
+  },
+  "2-Methyltetrahydropyran": {
+    "smiles": "CC1CCCCO1",
+    "formula": "C6H12O",
+    "mw": "100.16"
+  },
+  "3,4-Dimethoxytoluene": {
+    "smiles": "CC1=CC(=C(C=C1)OC)OC",
+    "formula": "C9H12O2",
+    "mw": "152.19"
+  },
+  "3,5-Dimethyldihydro-2(3H)-furanone": {
+    "smiles": "CC1CC(OC1=O)C",
+    "formula": "C6H10O2",
+    "mw": "114.14"
+  },
+  "3,6-Dihydro-2H-pyran-2-one": {
+    "smiles": "C1C=CCOC1=O",
+    "formula": "C5H6O2",
+    "mw": "98.10"
+  },
+  "3-Ethyl-2-hydroxycyclopent-2-en-1-one": {
+    "smiles": "CCC1=C(C(=O)CC1)O",
+    "formula": "C7H10O2",
+    "mw": "126.15"
+  },
+  "3-Ethylhexane": {
+    "smiles": "CCCC(CC)CC",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "3-Ethyloctane": {
+    "smiles": "CCCCCC(CC)CC",
+    "formula": "C10H22",
+    "mw": "142.28"
+  },
+  "3-Hexanone": {
+    "smiles": "CCCC(=O)CC",
+    "formula": "C6H12O",
+    "mw": "100.16"
+  },
+  "3-Hydroxy-2-butanone": {
+    "smiles": "CC(C(=O)C)O",
+    "formula": "C4H8O2",
+    "mw": "88.11"
+  },
+  "3-Hydroxy-4-pyrone": {
+    "smiles": "C1=COC=C(C1=O)O",
+    "formula": "C5H4O3",
+    "mw": "112.08"
+  },
+  "3-Methyl-1,1'-biphenyl": {
+    "smiles": "CC1=CC(=CC=C1)C2=CC=CC=C2",
+    "formula": "C13H12",
+    "mw": "168.23"
+  },
+  "3-Methyl-1-butyne": {
+    "smiles": "CC(C)C#C",
+    "formula": "C5H8",
+    "mw": "68.12"
+  },
+  "3-Methyl-1-hexene": {
+    "smiles": "CCCC(C)C=C",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "3-Methyl-5H-furan-2-one": {
+    "smiles": "CC1=CCOC1=O",
+    "formula": "C5H6O2",
+    "mw": "98.10"
+  },
+  "3-Methylcyclohexanol": {
+    "smiles": "CC1CCCC(C1)O",
+    "formula": "C7H14O",
+    "mw": "114.19"
+  },
+  "3-Methylcyclopent-2-en-1-one": {
+    "smiles": "CC1=CC(=O)CC1",
+    "formula": "C6H8O",
+    "mw": "96.13"
+  },
+  "3-Methyldecane": {
+    "smiles": "CCCCCCCC(C)CC",
+    "formula": "C11H24",
+    "mw": "156.31"
+  },
+  "3-Methylheptadecane": {
+    "smiles": "CCCCCCCCCCCCCCC(C)CC",
+    "formula": "C18H38",
+    "mw": "254.5"
+  },
+  "3-Methylheptane": {
+    "smiles": "CCCCC(C)CC",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "3-Methylhexane": {
+    "smiles": "CCCC(C)CC",
+    "formula": "C7H16",
+    "mw": "100.20"
+  },
+  "3-Methylnonane": {
+    "smiles": "CCCCCCC(C)CC",
+    "formula": "C10H22",
+    "mw": "142.28"
+  },
+  "3-Methyloctane": {
+    "smiles": "CCCCCC(C)CC",
+    "formula": "C9H20",
+    "mw": "128.25"
+  },
+  "3-Methylpentane": {
+    "smiles": "CCC(C)CC",
+    "formula": "C6H14",
+    "mw": "86.18"
+  },
+  "3-Octen-2-one": {
+    "smiles": "CCCC/C=C/C(=O)C",
+    "formula": "C8H14O",
+    "mw": "126.20"
+  },
+  "3-Octyne": {
+    "smiles": "CCCCC#CCC",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "4,7-Dimethyl-1H-indene": {
+    "smiles": "CC1=C2CC=CC2=C(C=C1)C",
+    "formula": "C11H12",
+    "mw": "144.21"
+  },
+  "4,7-Dimethyl-2,3-dihydro-1H-indene": {
+    "smiles": "CC1=C2CCCC2=C(C=C1)C",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "4-((1E)-3-Hydroxy-1-propenyl)-2-methoxyphenol": {
+    "smiles": "COC1=C(C=CC(=C1)/C=C/CO)O",
+    "formula": "C10H12O3",
+    "mw": "180.20"
+  },
+  "4-Ethyl-1,2-dimethylbenzene": {
+    "smiles": "CCC1=CC(=C(C=C1)C)C",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "4-Ethyl-2-methoxyphenol": {
+    "smiles": "CCC1=CC(=C(C=C1)O)OC",
+    "formula": "C9H12O2",
+    "mw": "152.19"
+  },
+  "4-Ethylcyclohexene": {
+    "smiles": "CCC1CCC=CC1",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "4-Hydroxy-3-methoxybenzeneacetic acid": {
+    "smiles": "COC1=C(C=CC(=C1)CC(=O)O)O",
+    "formula": "C9H10O4",
+    "mw": "182.17"
+  },
+  "4-Hydroxy-3-methoxyphenylpropionic acid": {
+    "smiles": "CC(C1=CC(=C(C=C1)O)OC)C(=O)O",
+    "formula": "C10H12O4",
+    "mw": "196.20"
+  },
+  "4-Hydroxyvaleric acid lactone": {
+    "smiles": "CC1CCC(=O)O1",
+    "formula": "C5H8O2",
+    "mw": "100.12"
+  },
+  "4-Methyl-1,1'-biphenyl": {
+    "smiles": "CC1=CC=C(C=C1)C2=CC=CC=C2",
+    "formula": "C13H12",
+    "mw": "168.23"
+  },
+  "4-Methyl-2,3-dihydro-1H-indene": {
+    "smiles": "CC1=C2CCCC2=CC=C1",
+    "formula": "C10H12",
+    "mw": "132.20"
+  },
+  "4-Methyl-2-methoxyphenol": {
+    "smiles": "CC1=CC(=C(C=C1)O)OC",
+    "formula": "C8H10O2",
+    "mw": "138.16"
+  },
+  "4-Methyl-5H-furan-2-one": {
+    "smiles": "CC1=CC(=O)OC1",
+    "formula": "C5H6O2",
+    "mw": "98.10"
+  },
+  "4-Methylcyclohexanol": {
+    "smiles": "CC1CCC(CC1)O",
+    "formula": "C7H14O",
+    "mw": "114.19"
+  },
+  "4-Methylcyclohexene": {
+    "smiles": "CC1CCC=CC1",
+    "formula": "C7H12",
+    "mw": "96.17"
+  },
+  "4-Methylheptane": {
+    "smiles": "CCCC(C)CCC",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "4-Methylnonane": {
+    "smiles": "CCCCCC(C)CCC",
+    "formula": "C10H22",
+    "mw": "142.28"
+  },
+  "4-Methyloctane": {
+    "smiles": "CCCCC(C)CCC",
+    "formula": "C9H20",
+    "mw": "128.25"
+  },
+  "4-Methylphenol": {
+    "smiles": "CC1=CC=C(C=C1)O",
+    "formula": "C7H8O",
+    "mw": "108.14"
+  },
+  "4-Propyl-2-methoxyphenol": {
+    "smiles": "CCCC1=CC(=C(C=C1)O)OC",
+    "formula": "C10H14O2",
+    "mw": "166.22"
+  },
+  "4-Propylcyclohexene": {
+    "smiles": "CCCC1=CCCCC1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "5,7-Dimethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1=CC(=C2CCCCC2=C1)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "5-(Hydroxymethyl)-2-furancarboxaldehyde": {
+    "smiles": "C1=C(OC(=C1)C=O)CO",
+    "formula": "C6H6O3",
+    "mw": "126.11"
+  },
+  "5-Butyl-6-hexyloctahydro-1H-indene": {
+    "smiles": "CCCCCCC1CC2CCCC2CC1CCCC",
+    "formula": "C19H36",
+    "mw": "264.5"
+  },
+  "5-Dodecyne": {
+    "smiles": "CCCCCCC#CCCCC",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "5-Methyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CC1=C2CCCCC2=CC=C1",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "5-Methyl-5H-furan-2-one": {
+    "smiles": "CC1C=CC(=O)O1",
+    "formula": "C5H6O2",
+    "mw": "98.10"
+  },
+  "5-Methylfurfural": {
+    "smiles": "CC1=CC=C(O1)C=O",
+    "formula": "C6H6O2",
+    "mw": "110.11"
+  },
+  "5-Methyloctahydro-1H-indene": {
+    "smiles": "CC1CCC2CCCC2C1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "5-Undecyne": {
+    "smiles": "CCCCCC#CCCCC",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "5H-Furan-2-one": {
+    "smiles": "C1C=CC(=O)O1",
+    "formula": "C4H4O2",
+    "mw": "84.07"
+  },
+  "6-Ethyl-1,2,3,4-tetrahydronaphthalene": {
+    "smiles": "CCC1=CC2=C(CCCC2)C=C1",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "7-Butylbicyclo[4.1.0]heptane": {
+    "smiles": "CCCCC1C2C1CCCC2",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "7-Hexadecyne": {
+    "smiles": "CCCCCCCCC#CCCCCCC",
+    "formula": "C16H30",
+    "mw": "222.41"
+  },
+  "7-Methyl-3,4-octadiene": {
+    "smiles": "CCC=C=CCC(C)C",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "7-Pentadecyne": {
+    "smiles": "CCCCCCCC#CCCCCCC",
+    "formula": "C15H28",
+    "mw": "208.38"
+  },
+  "7-Pentylbicyclo[4.1.0]heptane": {
+    "smiles": "CCCCCC1C2C1CCCC2",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "7-Tetradecyne": {
+    "smiles": "CCCCCCC#CCCCCCC",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "8-Hexadecyne": {
+    "smiles": "CCCCCCCC#CCCCCCCC",
+    "formula": "C16H30",
+    "mw": "222.41"
+  },
+  "9-Ethyl-1,2,3,4,5,6,7,8-octahydroanthracene": {
+    "smiles": "CCC1=C2CCCCC2=CC3=C1CCCC3",
+    "formula": "C16H22",
+    "mw": "214.35"
+  },
+  "9-Methyl-S-octahydroanthracene": {
+    "smiles": "CC1=C2CCCCC2=CC3=C1CCCC3",
+    "formula": "C15H20",
+    "mw": "200.32"
+  },
+  "9-Methylbicyclo[3.3.1]nonane": {
+    "smiles": "CC1C2CCCC1CCC2",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Acetic acid": {
+    "smiles": "CC(=O)O",
+    "formula": "C2H4O2",
+    "mw": "60.05"
+  },
+  "Benzyl methyl ether": {
+    "smiles": "COCC1=CC=CC=C1",
+    "formula": "C8H10O",
+    "mw": "122.16"
+  },
+  "Bicyclo[8.1.0]undecane": {
+    "smiles": "C1CCCCC2CC2CCC1",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "Butane": {
+    "smiles": "CCCC",
+    "formula": "C4H10",
+    "mw": "58.12"
+  },
+  "Butanoic acid": {
+    "smiles": "CCCC(=O)O",
+    "formula": "C4H8O2",
+    "mw": "88.11"
+  },
+  "Butylbenzene": {
+    "smiles": "CCCCC1=CC=CC=C1",
+    "formula": "C10H14",
+    "mw": "134.22"
+  },
+  "Butylcyclohexane": {
+    "smiles": "CCCCC1CCCCC1",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Butylcyclopentane": {
+    "smiles": "CCCCC1CCCC1",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Campherenone": {
+    "smiles": "CC(=CCCC1(C2CCC1(C(=O)C2)C)C)C",
+    "formula": "C15H24O",
+    "mw": "220.35"
+  },
+  "Cis,cis-1,6-Dimethylspiro[4.5]decane": {
+    "smiles": "C[C@@H]1CCCC[C@@]12CCC[C@@H]2C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "Cis-1,2,3,4,4a,9a-Hexahydrofluorene": {
+    "smiles": "C1CCC2C(C1)C=C3C2=CC=C=C3",
+    "formula": "C13H14",
+    "mw": "170.25"
+  },
+  "Cis-1,2-Dimethylcyclohexane": {
+    "smiles": "C[C@@H]1CCCC[C@@H]1C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Cis-1,3-Dimethylcyclohexane": {
+    "smiles": "C[C@@H]1CCC[C@@H](C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Cis-1,3-Dimethylcyclopentane": {
+    "smiles": "C[C@@H]1CC[C@@H](C1)C",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "Cis-1-(Cyclohexylmethyl)-2-ethylcyclohexane": {
+    "smiles": "CCC1CCCCC1CC2CCCCC2",
+    "formula": "C15H28",
+    "mw": "208.38"
+  },
+  "Cis-1-(Cyclohexylmethyl)-4-methylcyclohexane": {
+    "smiles": "CC1CCC(CC1)CC2CCCCC2",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "Cis-1-Ethyl-2-methylcyclohexane": {
+    "smiles": "CC[C@H]1CCCC[C@H]1C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Cis-1-Ethyl-2-methylcyclopentane": {
+    "smiles": "CC[C@H]1CCC[C@H]1C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Cis-1-Ethyl-3-methylcyclohexane": {
+    "smiles": "CC[C@H]1CCC[C@H](C1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Cis-1-Ethyl-3-methylcyclopentane": {
+    "smiles": "CC[C@@H]1CC[C@@H](C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Cis-1-Ethyl-4-methylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Cis-1-Methyl-4-(1-methylethyl)cyclohexane": {
+    "smiles": "CC1CCC(CC1)C(C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Cis-2-Decyl-3-(5-methylhexyl)oxirane": {
+    "smiles": "CCCCCCCCCC[C@@H]1[C@@H](O1)CCCCC(C)C",
+    "formula": "C19H38O",
+    "mw": "282.5"
+  },
+  "Cis-bicyclo[5.3.0]decane": {
+    "smiles": "C1CC[C@@H]2CCC[C@@H]2CC1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Cis-decahydronaphthalene": {
+    "smiles": "C1CCC2CCCCC2C1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Cis-dihydrocarvone": {
+    "smiles": "C[C@@H]1CC[C@@H](CC1=O)C(=C)C",
+    "formula": "C10H16O",
+    "mw": "152.23"
+  },
+  "Cis-octahydro-1H-indene": {
+    "smiles": "C1CC[C@H]2CCC[C@H]2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "Cyclododecanemethanol": {
+    "smiles": "C1CCCCCC(CCCCC1)CO",
+    "formula": "C13H26O",
+    "mw": "198.34"
+  },
+  "Cyclododecene": {
+    "smiles": "C1CCCCC/C=C\\CCCC1",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "Cycloheptanone": {
+    "smiles": "C1CCCC(=O)CC1",
+    "formula": "C7H12O",
+    "mw": "112.17"
+  },
+  "Cyclohexane": {
+    "smiles": "C1CCCCC1",
+    "formula": "C6H12",
+    "mw": "84.16"
+  },
+  "Cyclohexanol": {
+    "smiles": "C1CCC(CC1)O",
+    "formula": "C6H12O",
+    "mw": "100.16"
+  },
+  "Cyclohexylbenzene": {
+    "smiles": "C1CCC(CC1)C2=CC=CC=C2",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "Cyclopent-2-en-1-one": {
+    "smiles": "C1CC(=O)C=C1",
+    "formula": "C5H6O",
+    "mw": "82.10"
+  },
+  "Cyclopentane": {
+    "smiles": "C1CCCC1",
+    "formula": "C5H10",
+    "mw": "70.13"
+  },
+  "Cyclopentanone": {
+    "smiles": "C1CCC(=O)C1",
+    "formula": "C5H8O",
+    "mw": "84.12"
+  },
+  "Cyclopentylcyclohexane": {
+    "smiles": "C1CCC(CC1)C2CCCC2",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "D-Allose": {
+    "smiles": "C([C@@H]1[C@H]([C@H]([C@H](C(O1)O)O)O)O)O",
+    "formula": "C6H12O6",
+    "mw": "180.16"
+  },
+  "Decahydronaphthalene": {
+    "smiles": "C1CCC2CCCCC2C1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Decane": {
+    "smiles": "CCCCCCCCCC",
+    "formula": "C10H22",
+    "mw": "142.28"
+  },
+  "Decyl pentafluoropropionate": {
+    "smiles": "CCCCCCCCCCOC(=O)C(C(F)(F)F)(F)F",
+    "formula": "C13H21F5O2",
+    "mw": "304.30"
+  },
+  "Diethylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)CC",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Dihydro-2(3H)-furanone": {
+    "smiles": "C1CC(=O)OC1",
+    "formula": "C4H6O2",
+    "mw": "86.09"
+  },
+  "Dihydroconiferyl alcohol": {
+    "smiles": "COC1=C(C=CC(=C1)CCCO)O",
+    "formula": "C10H14O3",
+    "mw": "182.22"
+  },
+  "Dodecahydro-1H-fluorene": {
+    "smiles": "C1CCC2C(C1)CC3C2CCCC3",
+    "formula": "C13H22",
+    "mw": "178.31"
+  },
+  "Eicosane": {
+    "smiles": "CCCCCCCCCCCCCCCCCCCC",
+    "formula": "C20H42",
+    "mw": "282.5"
+  },
+  "Ethane-1,2-diol": {
+    "smiles": "C(CO)O",
+    "formula": "C2H6O2",
+    "mw": "62.07"
+  },
+  "Ethanol": {
+    "smiles": "CCO",
+    "formula": "C2H6O",
+    "mw": "46.07"
+  },
+  "Ethylbenzene": {
+    "smiles": "CCC1=CC=CC=C1",
+    "formula": "C8H10",
+    "mw": "106.16"
+  },
+  "Ethylcyclohexane": {
+    "smiles": "CCC1CCCCC1",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Ethylcyclopentane": {
+    "smiles": "CCC1CCCC1",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "Eugenol": {
+    "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+    "formula": "C10H12O2",
+    "mw": "164.20"
+  },
+  "Heptadecane": {
+    "smiles": "CCCCCCCCCCCCCCCCC",
+    "formula": "C17H36",
+    "mw": "240.5"
+  },
+  "Heptane": {
+    "smiles": "CCCCCCC",
+    "formula": "C7H16",
+    "mw": "100.20"
+  },
+  "Heptylcyclohexane": {
+    "smiles": "CCCCCCCC1CCCCC1",
+    "formula": "C13H26",
+    "mw": "182.35"
+  },
+  "Hexadecane": {
+    "smiles": "CCCCCCCCCCCCCCCC",
+    "formula": "C16H34",
+    "mw": "226.44"
+  },
+  "Hexahydroindan": {
+    "smiles": "C1CCC2CCCC2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "Hexane": {
+    "smiles": "CCCCCC",
+    "formula": "C6H14",
+    "mw": "86.18"
+  },
+  "Hexylcyclohexane": {
+    "smiles": "CCCCCCC1CCCCC1",
+    "formula": "C12H24",
+    "mw": "168.32"
+  },
+  "Hexylcyclopentane": {
+    "smiles": "CCCCCCC1CCCC1",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "Hydroquinone": {
+    "smiles": "C1=CC(=CC=C1O)O",
+    "formula": "C6H6O2",
+    "mw": "110.11"
+  },
+  "Hydroxyacetaldehyde": {
+    "smiles": "C(C=O)O",
+    "formula": "C2H4O2",
+    "mw": "60.05"
+  },
+  "Maltol": {
+    "smiles": "CC1=C(C(=O)C=CO1)O",
+    "formula": "C6H6O3",
+    "mw": "126.11"
+  },
+  "Methyl acetate": {
+    "smiles": "CC(=O)OC",
+    "formula": "C3H6O2",
+    "mw": "74.08"
+  },
+  "Methylcyclohexane": {
+    "smiles": "CC1CCCCC1",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "Methylcyclopentane": {
+    "smiles": "CC1CCCC1",
+    "formula": "C6H12",
+    "mw": "84.16"
+  },
+  "Nonadecane": {
+    "smiles": "CCCCCCCCCCCCCCCCCCC",
+    "formula": "C19H40",
+    "mw": "268.5"
+  },
+  "Nonane": {
+    "smiles": "CCCCCCCCC",
+    "formula": "C9H20",
+    "mw": "128.25"
+  },
+  "Octadecane": {
+    "smiles": "CCCCCCCCCCCCCCCCCC",
+    "formula": "C18H38",
+    "mw": "254.5"
+  },
+  "Octahydro-1H-indene": {
+    "smiles": "C1CCC2CCCC2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "Octahydro-5-methyl-1H-indene": {
+    "smiles": "CC1CCC2CCCC2C1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Octahydropentalene": {
+    "smiles": "C1CC2CCCC2C1",
+    "formula": "C8H14",
+    "mw": "110.20"
+  },
+  "Octane": {
+    "smiles": "CCCCCCCC",
+    "formula": "C8H18",
+    "mw": "114.23"
+  },
+  "Pentadecane": {
+    "smiles": "CCCCCCCCCCCCCCC",
+    "formula": "C15H32",
+    "mw": "212.41"
+  },
+  "Pentane": {
+    "smiles": "CCCCC",
+    "formula": "C5H12",
+    "mw": "72.15"
+  },
+  "Pentylcyclohexane": {
+    "smiles": "CCCCCC1CCCCC1",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "Pentylcyclopentane": {
+    "smiles": "CCCCCC1CCCC1",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Perhydrophenalene": {
+    "smiles": "C1CC2CCCC3C2C(C1)CCC3",
+    "formula": "C13H22",
+    "mw": "178.31"
+  },
+  "Perhydrophenanthrene": {
+    "smiles": "C1CCC2C(C1)CCC3C2CCCC3",
+    "formula": "C14H24",
+    "mw": "192.34"
+  },
+  "Phenol": {
+    "smiles": "C1=CC=C(C=C1)O",
+    "formula": "C6H6O",
+    "mw": "94.11"
+  },
+  "Propanal": {
+    "smiles": "CCC=O",
+    "formula": "C3H6O",
+    "mw": "58.08"
+  },
+  "Propane-1,2-diol": {
+    "smiles": "CC(CO)O",
+    "formula": "C3H8O2",
+    "mw": "76.09"
+  },
+  "Propanoic acid": {
+    "smiles": "CCC(=O)O",
+    "formula": "C3H6O2",
+    "mw": "74.08"
+  },
+  "Propylbenzene": {
+    "smiles": "CCCC1=CC=CC=C1",
+    "formula": "C9H12",
+    "mw": "120.19"
+  },
+  "Propylcyclohexane": {
+    "smiles": "CCCC1CCCCC1",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Propylcyclopentane": {
+    "smiles": "CCCC1CCCC1",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Spiro[4.5]decane": {
+    "smiles": "C1CCC2(CC1)CCCC2",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Tetradecahydro-1-methylphenanthrene": {
+    "smiles": "CC1CCCC2C1CCC3C2CCCC3",
+    "formula": "C15H26",
+    "mw": "206.37"
+  },
+  "Tetradecahydroanthracene": {
+    "smiles": "C1CCC2CC3CCCCC3CC2C1",
+    "formula": "C14H24",
+    "mw": "192.34"
+  },
+  "Tetradecahydrophenanthrene": {
+    "smiles": "C1CCC2C(C1)CCC3C2CCCC3",
+    "formula": "C14H24",
+    "mw": "192.34"
+  },
+  "Tetradecane": {
+    "smiles": "CCCCCCCCCCCCCC",
+    "formula": "C14H30",
+    "mw": "198.39"
+  },
+  "Tetradecyloxirane": {
+    "smiles": "CCCCCCCCCCCCCCC1CO1",
+    "formula": "C16H32O",
+    "mw": "240.42"
+  },
+  "Tetrahydro-2H-pyran": {
+    "smiles": "C1CCOCC1",
+    "formula": "C5H10O",
+    "mw": "86.13"
+  },
+  "Tetrahydrofuran": {
+    "smiles": "C1CCOC1",
+    "formula": "C4H8O",
+    "mw": "72.11"
+  },
+  "Tetrahydrofurfuryl alcohol": {
+    "smiles": "C1CC(OC1)CO",
+    "formula": "C5H10O2",
+    "mw": "102.13"
+  },
+  "Tetrahydropyran": {
+    "smiles": "C1CCOCC1",
+    "formula": "C5H10O",
+    "mw": "86.13"
+  },
+  "Toluene": {
+    "smiles": "CC1=CC=CC=C1",
+    "formula": "C7H8",
+    "mw": "92.14"
+  },
+  "Toluene (Methylbenzene)": {
+    "smiles": "CC1=CC=CC=C1",
+    "formula": "C7H8",
+    "mw": "92.14"
+  },
+  "Trans,trans-1,6-Dimethylspiro[4.5]decane": {
+    "smiles": "CC1CCCCC12CCCC2C",
+    "formula": "C12H22",
+    "mw": "166.30"
+  },
+  "Trans-1,2-Dimethylcyclohexane": {
+    "smiles": "C[C@@H]1CCCC[C@H]1C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Trans-1,3-Diethylcyclopentane": {
+    "smiles": "CC[C@@H]1CC[C@H](C1)CC",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Trans-1,3-Dimethylcyclohexane": {
+    "smiles": "C[C@@H]1CCC[C@H](C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Trans-1,3-Dimethylcyclopentane": {
+    "smiles": "C[C@@H]1CC[C@H](C1)C",
+    "formula": "C7H14",
+    "mw": "98.19"
+  },
+  "Trans-1,4-Diethylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)CC",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Trans-1,4-Dimethylcyclohexane": {
+    "smiles": "CC1CCC(CC1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Trans-1-(Cyclohexylmethyl)-2-ethylcyclohexane": {
+    "smiles": "CCC1CCCCC1CC2CCCCC2",
+    "formula": "C15H28",
+    "mw": "208.38"
+  },
+  "Trans-1-(Cyclohexylmethyl)-3-methylcyclohexane": {
+    "smiles": "CC1CCCC(C1)CC2CCCCC2",
+    "formula": "C14H26",
+    "mw": "194.36"
+  },
+  "Trans-1-Ethyl-2-methylcyclohexane": {
+    "smiles": "CC[C@@H]1CCCC[C@H]1C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Trans-1-Ethyl-3-methylcyclopentane": {
+    "smiles": "CC[C@@H]1CC[C@H](C1)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "Trans-1-Ethyl-4-methylcyclohexane": {
+    "smiles": "CCC1CCC(CC1)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "Trans-1-Methyl-4-(1-methylethyl)cyclohexane": {
+    "smiles": "CC1CCC(CC1)C(C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "Trans-2-Methyl-5-(1-methylethyl)cyclohexanone": {
+    "smiles": "CC1CCC(CC1=O)C(C)C",
+    "formula": "C10H18O",
+    "mw": "154.25"
+  },
+  "Trans-2-Methyldecalin": {
+    "smiles": "CC1CCCC2C1CCCC2",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "Trans-decahydronaphthalene": {
+    "smiles": "C1CCC2CCCCC2C1",
+    "formula": "C10H18",
+    "mw": "138.25"
+  },
+  "Trans-octahydro-1H-indene": {
+    "smiles": "C1CC[C@@H]2CCC[C@H]2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "Trans-octahydro-2(1H)-naphthalenone": {
+    "smiles": "C1CC[C@@H]2CC(=O)CC[C@H]2C1",
+    "formula": "C10H16O",
+    "mw": "152.23"
+  },
+  "Tridecane": {
+    "smiles": "CCCCCCCCCCCCC",
+    "formula": "C13H28",
+    "mw": "184.36"
+  },
+  "Trimethylstyrene": {
+    "smiles": "CC(=C(C)C1=CC=CC=C1)C",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "Trinoranastreptene": {
+    "smiles": "CC1=CC[C@@H]2[C@]13[C@]2(CCC=C3)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "Undecane": {
+    "smiles": "CCCCCCCCCCC",
+    "formula": "C11H24",
+    "mw": "156.31"
+  },
+  "Vanillin": {
+    "smiles": "COC1=C(C=CC(=C1)C=O)O",
+    "formula": "C8H8O3",
+    "mw": "152.15"
+  },
+  "cis-Octahydroindene": {
+    "smiles": "C1CCC2CCCC2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "n-Amylcyclohexane": {
+    "smiles": "CCCCCC1CCCCC1",
+    "formula": "C11H22",
+    "mw": "154.29"
+  },
+  "trans-2,4-Dimethyltetrahydrofuran": {
+    "smiles": "CC1CC(OC1)C",
+    "formula": "C6H12O",
+    "mw": "100.16"
+  },
+  "trans-Octahydroindene": {
+    "smiles": "C1CCC2CCCC2C1",
+    "formula": "C9H16",
+    "mw": "124.22"
+  },
+  "(1α,2β,3α)-1,2,3-Trimethylcyclohexane": {
+    "smiles": "CC1CCCC(C1C)C",
+    "formula": "C9H18",
+    "mw": "126.24"
+  },
+  "1-Trans-2-cis-3-trans-trimethylcyclopentane": {
+    "smiles": "CC1CCC(C1C)C",
+    "formula": "C8H16",
+    "mw": "112.21"
+  },
+  "(1-Methylpropyl)cyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1'-(1,2-Ethanediyl)biscyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1'-(1,3-Propanediyl)biscyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1'-(1,4-Butanediyl)biscyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1'-(1-Methyl-1,2-ethanediyl)biscyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1'-Methylenebiscyclohexane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,1-Dimethyl-2-(1,1-dimethylethyl)cyclobutane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,2,3,4-Tetrahydro-1,4-dimethylnaphthalene": {
+    "smiles": "CC1CCC(C2=CC=CC=C12)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-1-methylnaphthalene": {
+    "smiles": "CC1CCCC2=CC=CC=C12",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "1,2,3,4-Tetrahydro-2,7-dimethyl-naphthalene": {
+    "smiles": "CC1CCC2=C(C1)C=C(C=C2)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-2-naphthalene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,2,3,4-Tetrahydro-5,6-dimethylnaphthalene": {
+    "smiles": "CC1=C(C2=C(CCCC2)C=C1)C",
+    "formula": "C12H16",
+    "mw": "160.25"
+  },
+  "1,2,3,4-Tetrahydro-6-naphthalene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,2-Dihydro-1,2-dimethyl-1H-indene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,3,6-Trimethyl-8-ethyl-2,7-naphthyridine": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,6-Dimethylspiro[4.5]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1,7-Dimethyl-2-oxo-7-(4'-formyl-butyl)norbornane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1-(2-Methylpropyl)cyclohexene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1-(Ethyl isothiocyanato)-3-hydroxy-4-methoxybenzene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1-Methyl-decalin": {
+    "smiles": "CC1CCCC2C1CCCC2",
+    "formula": "C11H20",
+    "mw": "152.28"
+  },
+  "1-Octylcyclohexene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "18-Nor-abieta-8,11,13-triene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "18-Nor-abieta-8,11,13-trienedehydroabietin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "19-Norabietatriene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2,3-Dihydro-4,7-dimethyl 1H-indene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2,3-Dihydro-8-methyl-1,4-oxathiin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2,3-Epoxy-2-ethyl-6,6-dimethylbicyclo[3.1.1]heptane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2,4,6-Trimethylindane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2-Ethyl-4-methyl-5,6-dihydro-2H-pyran": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2-Isobutyl-3-methylcyclopentanone": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2-Methyl-7-pentylbicyclo[4.1.0]heptane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "2-Methylbicyclo[2.2.2]octane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "3,4-Epoxy-5,10-epi-elemasteriractinolide": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "3-(2,5-Dimethyl-1H-pyrrol-3-yl)-1,3-dihydro-2-indolinone": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "3-(4-Hydroxy-3-methoxyphenyl)propan-1-ol": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "3-Amino-2-cyano-6-methyl-6,7-dihydrothieno[2,3-b]pyrazine": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "3-Phenyl-1,4(E)-dodecadiene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "4-(4-Ethylcyclohexyl)-1-pentylcyclohexene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "4a(2H)-Octahydronaphthalenemethanol": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "5,6-Dimethyl-indan": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "5,8-Dimethyl-1,2,3,4-tetrahydro-1,4-methanonaphthalene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "5-Ethyl-1,3-dimethylindane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "5-Ethyl-2,2,6-trimethylindane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "5-Methylene-6-hepten-3-ol": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "6,6-Dimethylcyclooct-4-enone": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "7-Ethyl-1,4a,7-trimethylperhydrophenanthrene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "9-(3-Methoxycyclohexyl)oxy-9-borabicyclo[3.3.1]nonane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "9-Methyloctahydro-S-anthracene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Anti-1-Methyl-cis-decalin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Benzyl (dideuterated) methyl ether": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cis, cis-3-Ethylbicyclo[4.4.0]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cis-2-Ethylbicyclo[4.4.0]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cis-2-Methyl-1,1'-bicyclohexyl": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cis-2-Syn-methyldecalin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cis-syn-1-Methyldecahydronaphthalene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cyclohexane, (2-methylbutyl)": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Cyclohexene, 1-(2-methylpropyl)": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Decahydro-2-methyl naphthalene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Dimethyl-tetradecahydro-phenanthrene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Loganin aglycone": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Mucrolide": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Octahydro-phenanthrene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Salvialane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Syn-1-Methyl-cis-decalin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Tetradecahydro-1,2,3,4-tetramethylphenanthrene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Tetradecahydro-tetramethylphenanthrene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Tetradecahydrobenzocyclodecene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Trans, cis-2-Ethylbicyclo[4.4.0]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Trans, cis-3-Ethylbicyclo[4.4.0]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Trans-anti-trans-tetradecahydroanthracene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Trifluoroacetate oleyl alcohol": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Unknowns": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "Z-p-Menthane": {
+    "smiles": "CC1CCC(CC1)C(C)C",
+    "formula": "C10H20",
+    "mw": "140.27"
+  },
+  "cis-Anti-1-Methyldecalin": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "cis-Decalin, 2-syn-methyl": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "trans,cis-1,8-Dimethylspiro[4.5]decane": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "trans-anti-trans-Decahydroanthracene": {
+    "smiles": "",
+    "formula": "",
+    "mw": ""
+  },
+  "1-Methylnaphthalene, 1,2,3,4-tetrahydro": {
+    "smiles": "CC1CCCC2=CC=CC=C12",
+    "formula": "C11H14",
+    "mw": "146.23"
+  },
+  "3,4-Dimethyl-2-butenoic acid gamma lactone": {
+    "smiles": "CC1=C(C(=O)OC1)C",
+    "formula": "C6H8O2",
+    "mw": "112.13"
+  },
+  "3-(4-Hydroxy-3-methoxyphenyl)propenal": {
+    "smiles": "COC1=C(C=CC(=C1)/C=C/C=O)O",
+    "formula": "C10H10O3",
+    "mw": "178.18"
+  },
+  "3-Methoxy-4-hydroxyphenone": {
+    "smiles": "CC(=O)C1=CC(=C(C=C1)O)OC",
+    "formula": "C9H10O3",
+    "mw": "166.17"
+  },
+  "Homo-vanillin": {
+    "smiles": "COC1=C(C=CC(=C1)CC=O)O",
+    "formula": "C9H10O3",
+    "mw": "166.17"
+  }
+}
