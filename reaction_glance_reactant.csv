@@ -1,0 +1,54 @@
+﻿reactant,feasible_count,reactant_formula,reactant_class,C
+Acetic acid,1,C2H4O2,carboxylic_acid,2
+"Ethane-1,2-diol",1,C2H6O2,sugar_polyol,2
+Hydroxyacetaldehyde,1,C2H4O2,ketone_aldehyde,2
+1-Hydroxy-2-propanone,4,C3H6O2,ketone_aldehyde,3
+Methyl acetate,4,C3H6O2,carboxylic_acid,3
+Propanal,4,C3H6O,ketone_aldehyde,3
+Propanoic acid,4,C3H6O2,carboxylic_acid,3
+5H-Furan-2-one,12,C4H4O2,furan_lactone,4
+1-(Acetyloxy)-2-propanone,53,C5H8O3,ketone_aldehyde,5
+2-Hydroxycyclopent-2-en-1-one,53,C5H6O2,ketone_aldehyde,5
+2-Methoxytetrahydrofuran,53,C5H10O2,furan_lactone,5
+"3,6-Dihydro-2H-pyran-2-one",53,C5H6O2,ketone_aldehyde,5
+3-Hydroxy-4-pyrone,53,C5H4O3,ketone_aldehyde,5
+3-Methyl-1-butyne,53,C5H8,aliphatic_hc,5
+3-Methyl-5H-furan-2-one,53,C5H6O2,furan_lactone,5
+4-Methyl-5H-furan-2-one,53,C5H6O2,furan_lactone,5
+5-Methyl-5H-furan-2-one,53,C5H6O2,furan_lactone,5
+Cyclopent-2-en-1-one,53,C5H6O,ketone_aldehyde,5
+"1,4:3,6-Dianhydro-alpha-D-glucopyranose",118,C6H8O4,sugar_polyol,6
+"2,3-Anhydro-D-mannosan",118,C6H8O4,sugar_polyol,6
+"2,5-Dimethoxytetrahydrofuran",118,C6H12O3,furan_lactone,6
+2-Hydroxy-3-methylcyclopent-2-en-1-one,118,C6H8O2,ketone_aldehyde,6
+2-Methylcyclopent-2-en-1-one,118,C6H8O,ketone_aldehyde,6
+"3,4-Dimethyl-2-butenoic acid gamma lactone",118,C6H8O2,furan_lactone,6
+3-Methylcyclopent-2-en-1-one,118,C6H8O,ketone_aldehyde,6
+5-(Hydroxymethyl)-2-furancarboxaldehyde,118,C6H6O3,furan_lactone,6
+5-Methylfurfural,118,C6H6O2,furan_lactone,6
+D-Allose,118,C6H12O6,sugar_polyol,6
+Hydroquinone,118,C6H6O2,phenol,6
+Maltol,118,C6H6O3,alcohol_ether,6
+Phenol,118,C6H6O,phenol,6
+2-Methoxyphenol,206,C7H8O2,methoxyphenol,7
+"2-Methyl-1,4-benzenediol",206,C7H8O2,sugar_polyol,7
+2-Methylphenol,206,C7H8O,phenol,7
+3-Ethyl-2-hydroxycyclopent-2-en-1-one,206,C7H10O2,ketone_aldehyde,7
+4-Methylphenol,206,C7H8O,phenol,7
+"2,4-Dimethylphenol",368,C8H10O,phenol,8
+2-Methoxy-4-methylphenol,368,C8H10O2,methoxyphenol,8
+2-Methoxy-6-methylphenol,368,C8H10O2,methoxyphenol,8
+Vanillin,368,C8H8O3,ketone_aldehyde,8
+1-(4-Hydroxy-3-methoxyphenyl)ethanone,532,C9H10O3,ketone_aldehyde,9
+2-Methoxy-4-vinylphenol,532,C9H10O2,methoxyphenol,9
+2-Methoxybenzeneethanol,532,C9H12O2,methoxyphenol,9
+"3,4-Dimethoxytoluene",532,C9H12O2,aromatic_hc,9
+3-Methoxy-4-hydroxyphenone,532,C9H10O3,ketone_aldehyde,9
+4-Hydroxy-3-methoxybenzeneacetic acid,532,C9H10O4,methoxyphenol,9
+Homo-vanillin,532,C9H10O3,ketone_aldehyde,9
+2-Methoxy-4-(1-propenyl)phenol,701,C10H12O2,methoxyphenol,10
+3-(4-Hydroxy-3-methoxyphenyl)propenal,701,C10H10O3,ketone_aldehyde,10
+4-((1E)-3-Hydroxy-1-propenyl)-2-methoxyphenol,701,C10H12O3,methoxyphenol,10
+4-Hydroxy-3-methoxyphenylpropionic acid,701,C10H12O4,carboxylic_acid,10
+Dihydroconiferyl alcohol,701,C10H14O3,alcohol_ether,10
+Eugenol,701,C10H12O2,alcohol_ether,10

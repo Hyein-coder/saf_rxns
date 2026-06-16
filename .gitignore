@@ -1,0 +1,11 @@
+# JetBrains
+.idea/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+!.idea/runConfigurations/
+!.idea/misc.xml
+!.idea/modules.xml
+!*.iml
+!.idea/vcs.xml
+
+__pycache__/
